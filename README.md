@@ -1,46 +1,134 @@
-# Getting Started with Create React App
+# EBAC Sports - Redux Toolkit
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Projeto desenvolvido como atividade prática do curso Profissão Engenheiro Front-End da EBAC.
 
-## Available Scripts
+## Sobre o Projeto
 
-In the project directory, you can run:
+O objetivo desta atividade foi refatorar a aplicação original, substituindo o gerenciamento de estado baseado em React Hooks por Redux Toolkit.
 
-### `npm start`
+Além disso, as requisições à API foram migradas para Redux Toolkit Query, centralizando o gerenciamento de dados e melhorando a organização da aplicação.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Funcionalidades Implementadas
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+* Listagem de produtos esportivos
+* Adição de produtos ao carrinho
+* Adição e remoção de favoritos
+* Exibição da quantidade de itens favoritos
+* Exibição da quantidade de itens no carrinho
+* Cálculo automático do valor total do carrinho
+* Consumo de API utilizando Redux Toolkit Query
+* Gerenciamento global de estado com Redux Toolkit
 
-### `npm test`
+## Tecnologias Utilizadas
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* React
+* TypeScript
+* Redux Toolkit
+* Redux Toolkit Query
+* React Redux
+* Styled Components
+* Create React App
 
-### `npm run build`
+## Conceitos Aplicados
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Redux Toolkit
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Implementação de slices para gerenciamento dos estados:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* Carrinho
+* Favoritos
 
-### `npm run eject`
+### Redux Toolkit Query
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Utilização do RTK Query para:
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* Buscar produtos da API
+* Gerenciar cache automaticamente
+* Simplificar requisições HTTP
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### React Redux
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Utilização dos hooks:
 
-## Learn More
+* useSelector
+* useDispatch
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+para leitura e atualização do estado global da aplicação.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Estrutura do Projeto
+
+```text
+src/
+│
+├── components/
+│
+├── containers/
+│
+├── store/
+│   ├── reducers/
+│   │   ├── carrinho.ts
+│   │   └── favoritos.ts
+│   │
+│   ├── services/
+│   │   └── api.ts
+│   │
+│   └── index.ts
+│
+├── styles/
+│
+├── App.tsx
+└── index.tsx
+```
+
+## Instalação
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/henryoriondev/ebac_sports.git
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd ebac_sports
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+## Executando o Projeto
+
+```bash
+npm start
+```
+
+A aplicação será iniciada em:
+
+```text
+http://localhost:3000
+```
+
+## Gerando Build de Produção
+
+```bash
+npm run build
+```
+
+## Objetivos da Atividade
+
+* Migrar o gerenciamento de estado de useState para Redux Toolkit
+* Criar slices para gerenciamento de estado
+* Implementar Redux Toolkit Query
+* Utilizar useSelector
+* Utilizar useDispatch
+* Reduzir o prop drilling da aplicação
+
+## Autor
+
+Henry Orion Monteiro Machado de Souza
+
+Projeto desenvolvido para fins acadêmicos durante o curso Profissão Engenheiro Front-End da EBAC.
